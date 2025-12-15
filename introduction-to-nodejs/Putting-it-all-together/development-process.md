@@ -35,42 +35,42 @@ Hello, everyone! Over our last few lessons, we've focussed setting up our develo
 <!DOCTYPE html>
 
 <html lang="en">
-<head>
-   <meta charset="UTF-8" />
+  <head>
+    <meta charset="UTF-8" />
 
-   <title>Todo List App</title>
+    <title>Todo List App</title>
 
-   <link
+    <link
       href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
       rel="stylesheet"
-   />
-</head>
+    />
+  </head>
 
-<body class="bg-gray-100 h-screen">
-   <div class="container mx-auto p-8">
+  <body class="bg-gray-100 h-screen">
+    <div class="container mx-auto p-8">
       <h1 class="text-2xl font-bold text-center mb-6">Todo List App</h1>
 
       <div class="mb-4">
-      <input
-         type="text"
-         id="todo-input"
-         placeholder="Add a new todo"
-         class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
-      />
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Add a new todo"
+          class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+        />
 
-      <button
-         onclick="addTodo()"
-         class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-3"
-      >
-         Add Todo
-      </button>
+        <button
+          onclick="addTodo()"
+          class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-3"
+        >
+          Add Todo
+        </button>
       </div>
 
       <ul id="todo-list" class="list-disc space-y-2"></ul>
-   </div>
+    </div>
 
-   <script src="app.js"></script>
-</body>
+    <script src="app.js"></script>
+  </body>
 </html>
 ```
 
@@ -81,24 +81,24 @@ Hello, everyone! Over our last few lessons, we've focussed setting up our develo
       ```javascript
       let todos = [];
 
-            function addTodo() {
-            const input = document.getElementById('todo-input');
-            if (input.value.trim() !== '') {
-               todos.push(input.value.trim());
-               input.value = '';
-               renderTodos();
-            }
-            }
+      function addTodo() {
+        const input = document.getElementById("todo-input");
+        if (input.value.trim() !== "") {
+          todos.push(input.value.trim());
+          input.value = "";
+          renderTodos();
+        }
+      }
 
-            function renderTodos() {
-            const list = document.getElementById('todo-list');
-            list.innerHTML = '';
-            todos.forEach((todo, index) => {
-               const listItem = document.createElement('li');
-               listItem.textContent = todo;
-               list.appendChild(listItem);
-            });
-            }
+      function renderTodos() {
+        const list = document.getElementById("todo-list");
+        list.innerHTML = "";
+        todos.forEach((todo, index) => {
+          const listItem = document.createElement("li");
+          listItem.textContent = todo;
+          list.appendChild(listItem);
+        });
+      }
       ```
 
 **Version Control with Git**
@@ -131,19 +131,19 @@ Refer to this [target](https://www.pupilfirst.school/targets/18691) for Installi
      todos = []; // Missing 'let' keyword
 
      function addTodo() {
-       const input = document.getElementById('todo-input');
-       if (input.value.trim() !== '') {
+       const input = document.getElementById("todo-input");
+       if (input.value.trim() !== "") {
          todos.push(input.value.trim());
-         input.value = '';
+         input.value = "";
          renderTodos();
        }
      }
 
      function renderTodos() {
-       const list = document.getElementById('todo-list');
-       list.innerHTML = '';
+       const list = document.getElementById("todo-list");
+       list.innerHTML = "";
        todos.forEach((todo, index) => {
-         const listItem = document.createElement('li');
+         const listItem = document.createElement("li");
          listItem.textContent = todo;
          list.appendChild(listItem);
        });
@@ -158,19 +158,19 @@ Refer to this [target](https://www.pupilfirst.school/targets/18691) for Installi
      let todos = [];
 
      function addTodo() {
-       const input = document.getElementById('todo-input');
-       if (input.value.trim() !== '') {
+       const input = document.getElementById("todo-input");
+       if (input.value.trim() !== "") {
          todos.push(input.value.trim());
-         input.value = '';
+         input.value = "";
          renderTodos();
        }
      }
 
      function renderTodos() {
-       const list = document.getElementById('todo-list');
-       list.innerHTML = '';
+       const list = document.getElementById("todo-list");
+       list.innerHTML = "";
        todos.forEach((todo, index) => {
-         const listItem = document.createElement('li');
+         const listItem = document.createElement("li");
          listItem.textContent = todo;
          list.appendChild(listItem);
        });
@@ -178,7 +178,7 @@ Refer to this [target](https://www.pupilfirst.school/targets/18691) for Installi
      ```
 
      By adhering to ESLint's suggestions and declaring `todos` properly with `let`, our code becomes more reliable and less prone to errors.
-     
+
      Refer to this [target](https://www.pupilfirst.school/targets/18909) for detailed instructions on Code quality using ESLint.
 
    - With our code refined by Prettier and ESLint, it's time for the commit. Run `git add .` and then `git commit -m 'Refine code with Prettier and ESLint.'` Lastly, we push our project to GitHub with `git push origin main`, showcasing our clean, well-maintained project to the world.
@@ -193,17 +193,17 @@ Building upon our existing JavaScript code, let's enhance our Todo application b
 
 ```javascript
 function renderTodos() {
-  const list = document.getElementById('todo-list');
-  list.innerHTML = '';
+  const list = document.getElementById("todo-list");
+  list.innerHTML = "";
   todos.forEach((todo, index) => {
-    const listItem = document.createElement('li');
+    const listItem = document.createElement("li");
     listItem.textContent = todo;
 
     // Create a remove button for each todo
-    const removeBtn = document.createElement('button');
-    removeBtn.textContent = 'Delete';
-    removeBtn.style.marginLeft = '10px';
-    removeBtn.style.color = 'red';
+    const removeBtn = document.createElement("button");
+    removeBtn.textContent = "Delete";
+    removeBtn.style.marginLeft = "10px";
+    removeBtn.style.color = "red";
     removeBtn.onclick = function () {
       removeTodo(index);
     }; // Attach click handler to remove todo

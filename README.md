@@ -43,11 +43,11 @@ More details regarding the licensing history of this content can be found in [th
 
 ### Putting it all together
 
-7. [Development environment](./introduction-to-nodejs/Putting-it-all-together/developement-process.md)
+7. [Development environment](./introduction-to-nodejs/Putting-it-all-together/development-process.md)
 
 ### Milestone
 
-9. [Milestone](./introduction-to-nodejs/milestone/README.md)
+8. [Milestone](./introduction-to-nodejs/milestone/README.md)
 
 ## L2. Working with NPM
 
@@ -57,7 +57,7 @@ More details regarding the licensing history of this content can be found in [th
 2. [What is NPM?](./working-with-npm/about-npm-and-uses/README.md)
 3. [What is package.json](./working-with-npm/package-json-in-npm/README.md)
 4. [What are NPM scripts](./working-with-npm/npm-scripts/README.md)
-5. [Explore built in fs module](./working-with-npm/nodejs-fs-module/README.md)
+5. [Explore built-in fs module](./working-with-npm/nodejs-fs-module/README.md)
 6. [Explore streams](./working-with-npm/nodejs-stream-module/README.md)
 7. [Working with npm install](./working-with-npm/npm-install-packages/README.md)
 8. [Accepting command line arguments](./working-with-npm/accepting-cli-commands/README.md)
@@ -146,18 +146,18 @@ More details regarding the licensing history of this content can be found in [th
 ### Sequelize associations
 
 1. [Introduction](./user-authentication/introduction/README.md)
-2. [Create the `users` table with a sequelize migration]('./../user-authentication/create-users-table-with-sequelize-migration/README.md)
-3. [Associations: adding owners to todo]('./user-authentication/../../user-authentication/associations-adding-owners-to-todo/README.md)
+2. [Create the `users` table with a sequelize migration](./../user-authentication/create-users-table-with-sequelize-migration/README.md)
+3. [Associations: adding owners to todo](./user-authentication/../../user-authentication/associations-adding-owners-to-todo/README.md)
 
 ### Signing up new users
 
 4. [Creating a user sign-up page](./user-authentication/create-user-signup-page/README.md)
-5. [Add user authentication using passport.js]('./../user-authentication/authentication-using-passport/README.md)
+5. [Add user authentication using passport.js](./../user-authentication/authentication-using-passport/README.md)
 6. [Storing passwords with bcrypt](./user-authentication/storing-password-using-bcrypt/README.md)
 
 ### Cookies, sessions, and the user authentication workflow
 
-7. [Create a simple sign-in page which verifies the user's password]('./../user-authentication/signin-with-password-verification/README.md)
+7. [Create a simple sign-in page which verifies the user's password](./../user-authentication/signin-with-password-verification/README.md)
 8. [What exactly is a cookie and why should you care?](./user-authentication/why-cookies/README.md)
 9. [Implement sign-out by resetting the user session](./user-authentication/sign-out/README.md)
 10. [A logged-in user should see and modify only their own to-dos and nobody else's](./user-authentication/show-todos-for-logged-in-user/README.md)
